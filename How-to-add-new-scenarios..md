@@ -1,4 +1,5 @@
 **Mythos Cup**
+
 Add the tag `Mythos Cup` token to the Mythos Cup bag.
 
 Add `Mythos Cup Token` to all the tokens in the Mythos Cup.
