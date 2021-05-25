@@ -1,3 +1,12 @@
+** Scenario Bag **
+
+Add the following tokens:
+
+* Spawn Monster
+* Spawn Clue
+* Gate Burst
+* Headlines
+
 **Mythos Cup**
 
 Add the tag `Mythos Cup` token to the Mythos Cup bag.
