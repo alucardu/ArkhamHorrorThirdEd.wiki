@@ -2,10 +2,10 @@
 
 Add the following tokens:
 
-* Spawn Monster
-* Spawn Clue
-* Gate Burst
-* Headlines
+* Spawn Monster (tags: Setup, Read Headlines)
+* Spawn Clue (tags: Setup, Spawn Clue)
+* Gate Burst (tags: Setup, Gate Burst)
+* Headlines (tags: Setup, Read Headliens)
 
 **Mythos Cup**
 
