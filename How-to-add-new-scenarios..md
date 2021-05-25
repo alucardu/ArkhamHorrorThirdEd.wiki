@@ -1,9 +1,9 @@
 **Mythos Cup**
 Add correlating tags to the tokens that are added in the Mythos Cup:
- - Doom
- - Blank
- - Spawn Monster
- - Spawn Clue
- - Gate Burst
- - Reckoning
- - Spread Terror
+_ - Doom_
+ _- Blank_
+ _- Spawn Monster_
+ _- Spawn Clue_
+ _- Gate Burst_
+ _- Reckoning_
+ _- Spread Terror_
