@@ -8,6 +8,9 @@ Add the following tokens:
 * Headlines (tags: Setup, Read Headliens)
 * Randomizer bag
 
+Add the `Neighborhood` tag and `Neighborhood Tile` to each neighborhood tile.
+Add the `Street` tag to each street tile.
+
 # Mythos Cup
 
 Add the tag `Mythos Cup` token to the Mythos Cup bag.
