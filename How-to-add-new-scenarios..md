@@ -8,8 +8,10 @@ Add the following tokens:
 * Headlines (tags: Setup, Read Headliens)
 * Randomizer bag
 
-Add the `Neighborhood` tag and `Neighborhood Tile` to each neighborhood tile.
-Add the `Street` tag to each street tile.
+* Add the `Neighborhood` tag and `Neighborhood Tile` to each neighborhood tile.
+* Add the `Street` tag to each street tile.
+* Add the tags 'Monsters` and 'Setup` to each monster placed during setup.
+* Add the tags `Doom` and `Setup` to each doom token placed during setup.
 
 # Mythos Cup
 
