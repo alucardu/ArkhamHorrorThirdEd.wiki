@@ -1,4 +1,4 @@
-** Scenario Bag **
+# Scenario Bag
 
 Add the following tokens:
 
@@ -8,7 +8,7 @@ Add the following tokens:
 * Headlines (tags: Setup, Read Headliens)
 * Randomizer bag
 
-**Mythos Cup**
+# Mythos Cup
 
 Add the tag `Mythos Cup` token to the Mythos Cup bag.
 
