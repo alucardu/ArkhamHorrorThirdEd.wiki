@@ -2,7 +2,7 @@
 
 Add the following tokens:
 
-* Spawn Monster (tags: Setup, Read Headlines)
+* Spawn Monster (tags: Setup, Monsters)
 * Spawn Clue (tags: Setup, Spawn Clue)
 * Gate Burst (tags: Setup, Gate Burst)
 * Headlines (tags: Setup, Read Headliens)
