@@ -6,6 +6,7 @@ Add the following tokens:
 * Spawn Clue (tags: Setup, Spawn Clue)
 * Gate Burst (tags: Setup, Gate Burst)
 * Headlines (tags: Setup, Read Headliens)
+* Randomizer bag
 
 **Mythos Cup**
 
