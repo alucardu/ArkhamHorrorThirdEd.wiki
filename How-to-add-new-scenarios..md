@@ -15,6 +15,7 @@ Add the following tags:
 * Add the tags `Doom` and `Setup` to each doom token placed during setup
 * Add the tags `Neighborhood Deck` and the name of the deck (ie. Rivertown) to each neighborhood deck
 * Add the `Anomalies` tag to the anomalies deck
+* Add the tag `Number of Doom 2` to any event card with 2 Doom tokens on it
 
 # Mythos Cup
 
