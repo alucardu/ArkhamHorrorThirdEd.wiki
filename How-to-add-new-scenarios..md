@@ -10,7 +10,7 @@ Add the following tokens:
 
 Add the following tags:
 * Add the name of the tile (ie. Rivertown) tag and `Neighborhood Tile` to each neighborhood tile
-* Add the `Street` tag to each street tile
+* Add the `Street Tile` tag to each street tile
 * Add the tags `Monsters` and `Setup` to each monster placed during setup
 * Add the tags `Doom` and `Setup` to each doom token placed during setup
 * Add the tags `Neighborhood Deck` and the name of the deck (ie. Rivertown) to each neighborhood deck
