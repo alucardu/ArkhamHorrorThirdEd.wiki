@@ -20,6 +20,7 @@ Add the following tags:
 * Add the tag `Number of Doom 2` to any event card with 2 Doom tokens on it
 * Add the tags `Neighborhood Deck` and the name of the neighborhood to each neighborhood deck
 * Add the tags `Monster Deck` and `Setup` to the monster deck
+* Add the tag `Marker` to any marker tokens
 
 # Mythos Cup
 
