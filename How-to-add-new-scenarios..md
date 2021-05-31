@@ -27,7 +27,7 @@ Add the following tags:
 
 Add the script to the Mythos Cup object
 
-Add the tag `Mythos Cup` token to the Mythos Cup bag.
+Add the tag `Mythos Cup` to the Mythos Cup bag.
 
 Add `Mythos Cup Token` to all the tokens in the Mythos Cup.
 
