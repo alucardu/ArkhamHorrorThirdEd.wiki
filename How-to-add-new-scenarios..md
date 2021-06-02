@@ -23,6 +23,7 @@ Add the following tags:
 * Add the tags `Monster Deck` and `Setup` to the monster deck
 * Add the tag `Marker` to any marker tokens
 * Add the tags `Travel Route` and `Travel Route Tile` to each travel route tile
+* Add the tag `Terror Deck` to the terror deck
 
 # Mythos Cup
 
