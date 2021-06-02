@@ -22,6 +22,7 @@ Add the following tags:
 * Add the tags `Neighborhood Deck` and the name of the neighborhood to each neighborhood deck
 * Add the tags `Monster Deck` and `Setup` to the monster deck
 * Add the tag `Marker` to any marker tokens
+* Add the tags `Travel Route` and `Travel Route Tile` to each travel route tile
 
 # Mythos Cup
 
