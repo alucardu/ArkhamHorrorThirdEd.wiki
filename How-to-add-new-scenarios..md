@@ -35,6 +35,7 @@ Add `Mythos Cup Token` to all the tokens in the Mythos Cup.
 
 Add correlating tags to the tokens that are added in the Mythos Cup:
 - Doom
+- Read Headlines
 - Blank
 - Spawn Monster
 - Spawn Clue
